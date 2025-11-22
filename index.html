@@ -60,17 +60,16 @@
         </div>
     </header>
 
-    <!-- CONTENEDOR PRINCIPAL -->
     <main class="flex-grow flex flex-col items-center justify-center w-full max-w-6xl px-4 py-8" id="main-container">
         
-        <!-- VISTA 1: MENÚ PRINCIPAL (SELECCIÓN) -->
+        
         <div id="view-home" class="text-center w-full max-w-4xl transition-opacity duration-500">
             <h1 class="text-4xl md:text-5xl font-bold mb-4">Bienvenido al Sistema de Roles</h1>
             <p class="text-xl text-gray-200 mb-12">Selecciona una acción para comenzar</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
                 
-                <!-- Tarjeta 1: Ver Roles -->
+                
                 <button onclick="showRoles()" class="card-hover bg-white rounded-xl p-10 flex flex-col items-center justify-center cursor-pointer group h-64 w-full">
                     <div class="bg-gray-100 p-4 rounded-full mb-6 group-hover:bg-green-50 transition-colors">
                         <i data-lucide="list" class="w-10 h-10 text-gray-600 group-hover:text-siglo"></i>
@@ -79,7 +78,7 @@
                     <div class="w-16 h-1 bg-gray-200 mt-4 rounded group-hover:bg-siglo transition-colors"></div>
                 </button>
 
-                <!-- Tarjeta 2: Gestionar (Check/Grant) -->
+                
                 <button onclick="showManagement()" class="card-hover bg-white rounded-xl p-10 flex flex-col items-center justify-center cursor-pointer group h-64 w-full">
                     <div class="bg-gray-100 p-4 rounded-full mb-6 group-hover:bg-green-50 transition-colors">
                         <i data-lucide="user-cog" class="w-10 h-10 text-gray-600 group-hover:text-siglo"></i>
@@ -91,7 +90,7 @@
             </div>
         </div>
 
-        <!-- VISTA 2: LISTA DE ROLES (Inicialmente oculta) -->
+        !-- VISTA 2: LISTA DE ROLES (Inicialmente oculta) -->
         <div id="view-roles" class="hidden w-full max-w-5xl bg-white rounded-xl shadow-2xl overflow-hidden text-gray-800 fade-in">
             <!-- Cabecera de la vista -->
             <div class="bg-gray-50 p-6 border-b flex justify-between items-center">
@@ -106,7 +105,7 @@
                 </button>
             </div>
 
-            <!-- Área de contenido (Grilla) -->
+            
             <div class="p-6 bg-gray-50/50 min-h-[400px] max-h-[60vh] overflow-y-auto custom-scrollbar">
                 <div id="roles-loader" class="flex flex-col items-center justify-center h-64 text-gray-400">
                     <i data-lucide="loader-2" class="w-12 h-12 animate-spin mb-4 text-siglo"></i>
@@ -114,7 +113,7 @@
                 </div>
 
                 <div id="roles-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 hidden">
-                    <!-- Aquí se inyectarán las tarjetas JS -->
+                    <!-- Acá se inyectarán las tarjetas JS -->
                 </div>
                 
                 <!-- Mensaje de error si falla -->
@@ -127,7 +126,7 @@
             </div>
         </div>
 
-        <!-- VISTA 3: GESTIÓN DE USUARIO (Inicialmente oculta) -->
+        <!-- VISTA 3: GESTIÓN DE USUARIO (Primero oculta) -->
         <div id="view-management" class="hidden w-full max-w-4xl bg-white rounded-xl shadow-2xl overflow-hidden text-gray-800 fade-in">
             <div class="bg-gray-50 p-6 border-b flex justify-between items-center">
                 <h2 class="text-2xl font-bold text-gray-800 flex items-center gap-2">
@@ -158,7 +157,7 @@
         <p>&copy; 2025 App Roles - Siglo 21</p>
     </footer>
 
-    <!-- LÓGICA JAVASCRIPT PARA CONECTAR CON API.PY -->
+    <!-- JAVASCRIPT PARA CONECTAR CON API.PY -->
     <script>
         // Inicializar iconos
         lucide.createIcons();
@@ -258,4 +257,5 @@
         }
     </script>
 </body>
+
 </html>
